@@ -1,0 +1,20 @@
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and generated outputs
+dataset/
+outputs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
